@@ -26,19 +26,12 @@ Orientamos que não se ausente do chat, em casos de falta de interação a parti
     ],
  
     pesquisa_de_satisfacao: [
-        'Seu feedback sobre o atendimento GOL é essencial para nós. Por favor, compartilhe a sua experiência conosco. Agradecemos a sua avaliação. ✈️💬',
- 
-        'Sua opinião sobre o atendimento GOL é importante para nossa melhoria contínua. Por favor, dedique um momento para nos avaliar. 💖✈️',
- 
-        'Valorizamos a sua opinião sobre o atendimento GOL. Vou transferir para nossa pesquisa, sua avaliação é fundamental para nós. 💬✈️',
- 
-        'A sua avaliação sobre o atendimento GOL é importante para nós. Por favor, deixe-nos saber como foi sua experiência conosco através da nossa pesquisa. 💖✈️',
-        
-        'A GOL agradece o seu contato! Sua opinião é essencial para nós. Pedimos que avalie o atendimento e deixe uma breve descrição da sua experiência. Seu feedback nos ajuda a melhorar sempre! ✈️',
+               
+        '[Nome do cliente], antes de encerrarmos, gostaria de saber se você ficou satisfeito(a) com o meu atendimento e se consegui ajudar com sua solicitação. Peço, por gentileza, responder à nossa rápida pesquisa de satisfação. Sua avaliação é muito importante e faz toda a diferença para melhorarmos cada vez mais nosso atendimento. As notas vão de 1 a 5, sendo 5 a maior nota. Agradeço a sua participação! A GOL agradece seu contato e deseja a você um excelente voo 💖✈️',
     
-        'Obrigado pelo seu contato! 💖 Conte pra gente como foi sua experiência, seu feedback sobre o atendimento GOL faz toda a diferença! ✈️',
+        'A GOL agradece seu contato! 💖✈️ Sua opinião sobre o meu atendimento é muito importante para aprimorarmos continuamente nossos serviços. Por favor, dedique um momento para avaliar meu atendimento. Sua participação faz toda a diferença! Muito obrigada e tenha um excelente voo!',
 
-        'Agradecemos o seu contato! Gostaríamos de saber como foi sua experiência com o atendimento GOL. Por favor, avalie o atendimento e compartilhe seu feedback, ele é essencial para continuarmos aprimorando nossos serviços. ✈️'
+        'A GOL agradece seu contato! 💖✈️ Antes de encerrarmos, gostaria de pedir que avalie o meu atendimento. Sua opinião é muito importante e contribui para melhorarmos cada vez mais a sua experiência conosco! Sua avaliação faz toda a diferença! Agradeço a preferência e desejo a você um excelente voo! ✈️'
     ],
  
   alteracao_cadastral: [

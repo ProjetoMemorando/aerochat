@@ -31,7 +31,11 @@ Orientamos que não se ausente do chat, em casos de falta de interação a parti
     
         'A GOL agradece seu contato! 💖✈️ Sua opinião sobre o meu atendimento é muito importante para aprimorarmos continuamente nossos serviços. Por favor, dedique um momento para avaliar meu atendimento. Sua participação faz toda a diferença! Muito obrigada e tenha um excelente voo!',
 
-        'A GOL agradece seu contato! 💖✈️ Antes de encerrarmos, gostaria de pedir que avalie o meu atendimento. Sua opinião é muito importante e contribui para melhorarmos cada vez mais a sua experiência conosco! Sua avaliação faz toda a diferença! Agradeço a preferência e desejo a você um excelente voo! ✈️'
+        'A GOL agradece seu contato! 💖✈️ Antes de encerrarmos, gostaria de pedir que avalie o meu atendimento. Sua opinião é muito importante e contribui para melhorarmos cada vez mais a sua experiência conosco! Sua avaliação faz toda a diferença! Agradeço a preferência e desejo a você um excelente voo! ✈️',
+
+        'A GOL agradece seu contato! 💙✈️ Sua avaliação sobre o meu atendimento é muito importante. Ao finalizar, peço gentilmente que compartilhe sua experiência com o atendimento prestado. Agradeço pela atenção e desejo um ótimo dia!',
+
+        'A GOL agradece seu contato! 💖✈️ Sua opinião é muito importante para nós! Por isso, peço que reserve um momento para avaliar o meu atendimento. Sua avaliação faz toda a diferença e nos ajuda a melhorar cada vez mais. Muito obrigada e tenha um excelente dia!' 
     ],
  
   alteracao_cadastral: [
